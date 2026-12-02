@@ -55,7 +55,7 @@ Business domain: Retail Store Sales
 ## 🛠️ Tools & Technologies
 🐍 Python in Google Colab – Pandas, NumPy (cleaning & transformation); Matplotlib, Seaborn (visualisation) <br>
 📊 Power BI – data modelling, DAX measures, interactive dashboard <br>
-🐙 GitHub – storage of the dataset and notebook <br>
+🐙 GitHub – storage of raw and cleaned datasets <br>
 📁 CSV – data storage format <br>
 
 ## 🧹 Data Cleaning & Pre-Processing
